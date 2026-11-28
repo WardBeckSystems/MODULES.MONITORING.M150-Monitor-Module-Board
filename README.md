@@ -30,9 +30,5 @@ _KiCad: a schematic (`.kicad_sch`) traced from each electrical drawing, the modu
 - [PCB M150 - M150](KICAD/PCB%20M150%20-%20M150)
 - [index.html](KICAD/index.html)
 
-## Software
-
-- [index.html](SOFTWARE/index.html)
-
 ---
 Archive: Anthony Peter Kuzub · [WBSps.ca](https://WBSps.ca) · [WBSps.Kuzub.com](https://WBSps.Kuzub.com)
