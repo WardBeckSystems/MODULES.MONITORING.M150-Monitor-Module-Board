@@ -1,6 +1,6 @@
 # M150 Monitor Module Board · Monitoring
 
-Ward-Beck Systems M150, 1995|28. Wiki page: [M150 on WBSps.ca](https://wardbecksystems.github.io/WBSps.ca/PAGES/M150.html)
+Ward-Beck Systems M150, 1995|28. Wiki page: [M150 on WBSps.ca](https://wardbecksystems.github.io/WBSps.ca/WBSps.ca/Github.WardBeckSystems/MODULES.MONITORING.M150-Monitor-Module-Board/)
 
 | Folder | What is in it | Files |
 |---|---|---|
